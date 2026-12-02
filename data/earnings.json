@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30",
-  "window_from": "2026-09-01",
-  "window_to": "2027-05-29",
+  "generated_at": "2026-12-02",
+  "window_from": "2026-09-03",
+  "window_to": "2027-05-31",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
-  "event_count": 244,
+  "event_count": 248,
   "events": [
     {
       "title": "AAPL · AMC",
@@ -146,6 +146,16 @@
       "ticker": "CAVA",
       "sector": "Consumer & Retail",
       "name": "카바 그룹",
+      "timing": "AMC"
+    },
+    {
+      "title": "QCOM · AMC",
+      "start": "2026-11-04",
+      "color": "#B794F4",
+      "allDay": true,
+      "ticker": "QCOM",
+      "sector": "Tech",
+      "name": "퀄컴",
       "timing": "AMC"
     },
     {
@@ -469,24 +479,24 @@
       "timing": "BMO"
     },
     {
-      "title": "OLLI",
-      "start": "2026-12-07",
-      "color": "#68D391",
-      "allDay": true,
-      "ticker": "OLLI",
-      "sector": "Consumer & Retail",
-      "name": "올리스 바겐 아웃렛 홀딩스",
-      "timing": ""
-    },
-    {
-      "title": "AVAV",
+      "title": "AVAV · AMC",
       "start": "2026-12-08",
       "color": "#FC8181",
       "allDay": true,
       "ticker": "AVAV",
       "sector": "Aerospace & Defense",
       "name": "에어로바이런먼트",
-      "timing": ""
+      "timing": "AMC"
+    },
+    {
+      "title": "OLLI · BMO",
+      "start": "2026-12-08",
+      "color": "#68D391",
+      "allDay": true,
+      "ticker": "OLLI",
+      "sector": "Consumer & Retail",
+      "name": "올리스 바겐 아웃렛 홀딩스",
+      "timing": "BMO"
     },
     {
       "title": "ADBE · AMC",
@@ -579,6 +589,16 @@
       "timing": ""
     },
     {
+      "title": "USB · AMC",
+      "start": "2027-01-15",
+      "color": "#4299E1",
+      "allDay": true,
+      "ticker": "USB",
+      "sector": "Financials",
+      "name": "US 뱅코프",
+      "timing": "AMC"
+    },
+    {
       "title": "NFLX · AMC",
       "start": "2027-01-18",
       "color": "#B794F4",
@@ -606,16 +626,6 @@
       "ticker": "PLD",
       "sector": "REITs",
       "name": "프로로지스",
-      "timing": "AMC"
-    },
-    {
-      "title": "USB · AMC",
-      "start": "2027-01-19",
-      "color": "#4299E1",
-      "allDay": true,
-      "ticker": "USB",
-      "sector": "Financials",
-      "name": "US 뱅코프",
       "timing": "AMC"
     },
     {
@@ -846,16 +856,6 @@
       "ticker": "CMG",
       "sector": "Consumer & Retail",
       "name": "치폴레 멕시칸 그릴",
-      "timing": "AMC"
-    },
-    {
-      "title": "DELL · AMC",
-      "start": "2027-02-01",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "DELL",
-      "sector": "Tech",
-      "name": "델 테크놀로지스",
       "timing": "AMC"
     },
     {
@@ -1409,6 +1409,16 @@
       "timing": "AMC"
     },
     {
+      "title": "DELL · AMC",
+      "start": "2027-02-26",
+      "color": "#B794F4",
+      "allDay": true,
+      "ticker": "DELL",
+      "sector": "Tech",
+      "name": "델 테크놀로지스",
+      "timing": "AMC"
+    },
+    {
       "title": "AVGO",
       "start": "2027-03-02",
       "color": "#B794F4",
@@ -1549,16 +1559,6 @@
       "timing": "AMC"
     },
     {
-      "title": "PNC",
-      "start": "2027-04-13",
-      "color": "#4299E1",
-      "allDay": true,
-      "ticker": "PNC",
-      "sector": "Financials",
-      "name": "PNC 파이낸셜 서비스",
-      "timing": ""
-    },
-    {
       "title": "AA",
       "start": "2027-04-14",
       "color": "#F6AD55",
@@ -1586,6 +1586,16 @@
       "ticker": "PLD",
       "sector": "REITs",
       "name": "프로로지스",
+      "timing": ""
+    },
+    {
+      "title": "PNC",
+      "start": "2027-04-15",
+      "color": "#4299E1",
+      "allDay": true,
+      "ticker": "PNC",
+      "sector": "Financials",
+      "name": "PNC 파이낸셜 서비스",
       "timing": ""
     },
     {
@@ -2439,13 +2449,43 @@
       "timing": ""
     },
     {
-      "title": "DELL",
+      "title": "DLTR",
       "start": "2027-05-26",
+      "color": "#68D391",
+      "allDay": true,
+      "ticker": "DLTR",
+      "sector": "Consumer & Retail",
+      "name": "달러 트리",
+      "timing": ""
+    },
+    {
+      "title": "DELL",
+      "start": "2027-05-28",
       "color": "#B794F4",
       "allDay": true,
       "ticker": "DELL",
       "sector": "Tech",
       "name": "델 테크놀로지스",
+      "timing": ""
+    },
+    {
+      "title": "DG",
+      "start": "2027-05-31",
+      "color": "#68D391",
+      "allDay": true,
+      "ticker": "DG",
+      "sector": "Consumer & Retail",
+      "name": "달러 제너럴",
+      "timing": ""
+    },
+    {
+      "title": "HPE",
+      "start": "2027-05-31",
+      "color": "#B794F4",
+      "allDay": true,
+      "ticker": "HPE",
+      "sector": "Tech",
+      "name": "휴렛 팩커드 엔터프라이즈",
       "timing": ""
     }
   ]
