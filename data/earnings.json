@@ -1,53 +1,13 @@
 {
-  "generated_at": "2026-12-02",
-  "window_from": "2026-09-03",
-  "window_to": "2027-05-31",
+  "generated_at": "2026-12-03",
+  "window_from": "2026-09-04",
+  "window_to": "2027-06-01",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
-  "event_count": 248,
+  "event_count": 247,
   "events": [
-    {
-      "title": "AAPL · AMC",
-      "start": "2026-11-02",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "AAPL",
-      "sector": "Tech",
-      "name": "애플",
-      "timing": "AMC"
-    },
-    {
-      "title": "O · AMC",
-      "start": "2026-11-02",
-      "color": "#4FD1C5",
-      "allDay": true,
-      "ticker": "O",
-      "sector": "REITs",
-      "name": "리얼티 인컴",
-      "timing": "AMC"
-    },
-    {
-      "title": "PLTR · AMC",
-      "start": "2026-11-02",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "PLTR",
-      "sector": "Tech",
-      "name": "팔란티어 테크",
-      "timing": "AMC"
-    },
-    {
-      "title": "VNO · AMC",
-      "start": "2026-11-02",
-      "color": "#4FD1C5",
-      "allDay": true,
-      "ticker": "VNO",
-      "sector": "REITs",
-      "name": "보나도 리얼티 트러스트",
-      "timing": "AMC"
-    },
     {
       "title": "AMD · AMC",
       "start": "2026-11-03",
@@ -2486,6 +2446,36 @@
       "ticker": "HPE",
       "sector": "Tech",
       "name": "휴렛 팩커드 엔터프라이즈",
+      "timing": ""
+    },
+    {
+      "title": "AVGO",
+      "start": "2027-06-01",
+      "color": "#B794F4",
+      "allDay": true,
+      "ticker": "AVGO",
+      "sector": "Tech",
+      "name": "브로드컴",
+      "timing": ""
+    },
+    {
+      "title": "FIVE",
+      "start": "2027-06-01",
+      "color": "#68D391",
+      "allDay": true,
+      "ticker": "FIVE",
+      "sector": "Consumer & Retail",
+      "name": "파이브 빌로우",
+      "timing": ""
+    },
+    {
+      "title": "OLLI",
+      "start": "2027-06-01",
+      "color": "#68D391",
+      "allDay": true,
+      "ticker": "OLLI",
+      "sector": "Consumer & Retail",
+      "name": "올리스 바겐 아웃렛 홀딩스",
       "timing": ""
     }
   ]
