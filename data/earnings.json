@@ -1,93 +1,13 @@
 {
-  "generated_at": "2026-12-03",
-  "window_from": "2026-09-04",
-  "window_to": "2027-06-01",
+  "generated_at": "2026-12-04",
+  "window_from": "2026-09-05",
+  "window_to": "2027-06-02",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
-  "event_count": 247,
+  "event_count": 230,
   "events": [
-    {
-      "title": "AMD · AMC",
-      "start": "2026-11-03",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "AMD",
-      "sector": "Tech",
-      "name": "AMD",
-      "timing": "AMC"
-    },
-    {
-      "title": "ANET · AMC",
-      "start": "2026-11-03",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "ANET",
-      "sector": "Tech",
-      "name": "아리스타 네트웍스",
-      "timing": "AMC"
-    },
-    {
-      "title": "APO · BMO",
-      "start": "2026-11-03",
-      "color": "#4299E1",
-      "allDay": true,
-      "ticker": "APO",
-      "sector": "Financials",
-      "name": "아폴로 글로벌 매니지먼트",
-      "timing": "BMO"
-    },
-    {
-      "title": "CPNG · AMC",
-      "start": "2026-11-03",
-      "color": "#68D391",
-      "allDay": true,
-      "ticker": "CPNG",
-      "sector": "Consumer & Retail",
-      "name": "쿠팡",
-      "timing": "AMC"
-    },
-    {
-      "title": "HLNE · BMO",
-      "start": "2026-11-03",
-      "color": "#4299E1",
-      "allDay": true,
-      "ticker": "HLNE",
-      "sector": "Financials",
-      "name": "해밀턴 레인",
-      "timing": "BMO"
-    },
-    {
-      "title": "LDOS · BMO",
-      "start": "2026-11-03",
-      "color": "#FC8181",
-      "allDay": true,
-      "ticker": "LDOS",
-      "sector": "Aerospace & Defense",
-      "name": "레이도스 홀딩스",
-      "timing": "BMO"
-    },
-    {
-      "title": "SMCI · AMC",
-      "start": "2026-11-03",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "SMCI",
-      "sector": "Tech",
-      "name": "슈퍼 마이크로 컴퓨터",
-      "timing": "AMC"
-    },
-    {
-      "title": "YUM · BMO",
-      "start": "2026-11-03",
-      "color": "#68D391",
-      "allDay": true,
-      "ticker": "YUM",
-      "sector": "Consumer & Retail",
-      "name": "염 브랜즈",
-      "timing": "BMO"
-    },
     {
       "title": "ARM · AMC",
       "start": "2026-11-04",
@@ -489,14 +409,14 @@
       "timing": "AMC"
     },
     {
-      "title": "COST",
+      "title": "COST · AMC",
       "start": "2026-12-10",
       "color": "#68D391",
       "allDay": true,
       "ticker": "COST",
       "sector": "Consumer & Retail",
       "name": "코스트코 홀세일",
-      "timing": ""
+      "timing": "AMC"
     },
     {
       "title": "ORCL",
@@ -1979,106 +1899,6 @@
       "timing": ""
     },
     {
-      "title": "CPNG",
-      "start": "2027-05-03",
-      "color": "#68D391",
-      "allDay": true,
-      "ticker": "CPNG",
-      "sector": "Consumer & Retail",
-      "name": "쿠팡",
-      "timing": ""
-    },
-    {
-      "title": "HII",
-      "start": "2027-05-03",
-      "color": "#FC8181",
-      "allDay": true,
-      "ticker": "HII",
-      "sector": "Aerospace & Defense",
-      "name": "헌팅턴 잉걸스 인더스트리스",
-      "timing": ""
-    },
-    {
-      "title": "KKR",
-      "start": "2027-05-03",
-      "color": "#4299E1",
-      "allDay": true,
-      "ticker": "KKR",
-      "sector": "Financials",
-      "name": "KKR & CO",
-      "timing": ""
-    },
-    {
-      "title": "LDOS",
-      "start": "2027-05-03",
-      "color": "#FC8181",
-      "allDay": true,
-      "ticker": "LDOS",
-      "sector": "Aerospace & Defense",
-      "name": "레이도스 홀딩스",
-      "timing": ""
-    },
-    {
-      "title": "OXY",
-      "start": "2027-05-03",
-      "color": "#F6AD55",
-      "allDay": true,
-      "ticker": "OXY",
-      "sector": "Commodities",
-      "name": "옥시덴털 페트롤리엄",
-      "timing": ""
-    },
-    {
-      "title": "PLTR",
-      "start": "2027-05-03",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "PLTR",
-      "sector": "Tech",
-      "name": "팔란티어 테크",
-      "timing": ""
-    },
-    {
-      "title": "PYPL",
-      "start": "2027-05-03",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "PYPL",
-      "sector": "Tech",
-      "name": "페이팔 홀딩스",
-      "timing": ""
-    },
-    {
-      "title": "SMCI",
-      "start": "2027-05-03",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "SMCI",
-      "sector": "Tech",
-      "name": "슈퍼 마이크로 컴퓨터",
-      "timing": ""
-    },
-    {
-      "title": "TDG",
-      "start": "2027-05-03",
-      "color": "#FC8181",
-      "allDay": true,
-      "ticker": "TDG",
-      "sector": "Aerospace & Defense",
-      "name": "트랜스다임 그룹",
-      "timing": ""
-    },
-    {
-      "title": "VNO",
-      "start": "2027-05-03",
-      "color": "#4FD1C5",
-      "allDay": true,
-      "ticker": "VNO",
-      "sector": "REITs",
-      "name": "보나도 리얼티 트러스트",
-      "timing": ""
-    },
-    {
       "title": "APO",
       "start": "2027-05-04",
       "color": "#4299E1",
@@ -2476,6 +2296,16 @@
       "ticker": "OLLI",
       "sector": "Consumer & Retail",
       "name": "올리스 바겐 아웃렛 홀딩스",
+      "timing": ""
+    },
+    {
+      "title": "LULU",
+      "start": "2027-06-02",
+      "color": "#68D391",
+      "allDay": true,
+      "ticker": "LULU",
+      "sector": "Consumer & Retail",
+      "name": "룰루레몬 애슬레티카",
       "timing": ""
     }
   ]
