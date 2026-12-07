@@ -1,23 +1,13 @@
 {
-  "generated_at": "2026-12-06",
-  "window_from": "2026-09-07",
-  "window_to": "2027-06-04",
+  "generated_at": "2026-12-07",
+  "window_from": "2026-09-08",
+  "window_to": "2027-06-05",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
-  "event_count": 228,
+  "event_count": 224,
   "events": [
-    {
-      "title": "BLMN · BMO",
-      "start": "2026-11-06",
-      "color": "#68D391",
-      "allDay": true,
-      "ticker": "BLMN",
-      "sector": "Consumer & Retail",
-      "name": "블루민 브랜즈",
-      "timing": "BMO"
-    },
     {
       "title": "KKR · BMO",
       "start": "2026-11-09",
@@ -1706,36 +1696,6 @@
       "ticker": "CROX",
       "sector": "Consumer & Retail",
       "name": "크록스",
-      "timing": ""
-    },
-    {
-      "title": "DTE",
-      "start": "2027-04-28",
-      "color": "#F6AD55",
-      "allDay": true,
-      "ticker": "DTE",
-      "sector": "Commodities",
-      "name": "DTE 에너지",
-      "timing": ""
-    },
-    {
-      "title": "IRM",
-      "start": "2027-04-28",
-      "color": "#4FD1C5",
-      "allDay": true,
-      "ticker": "IRM",
-      "sector": "REITs",
-      "name": "아이언 마운틴",
-      "timing": ""
-    },
-    {
-      "title": "LHX",
-      "start": "2027-04-28",
-      "color": "#FC8181",
-      "allDay": true,
-      "ticker": "LHX",
-      "sector": "Aerospace & Defense",
-      "name": "L3 해리스 테크놀로지스",
       "timing": ""
     },
     {
