@@ -1,43 +1,13 @@
 {
-  "generated_at": "2026-12-09",
-  "window_from": "2026-09-10",
-  "window_to": "2027-06-07",
+  "generated_at": "2026-12-10",
+  "window_from": "2026-09-11",
+  "window_to": "2027-06-08",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
-  "event_count": 227,
+  "event_count": 225,
   "events": [
-    {
-      "title": "KKR · BMO",
-      "start": "2026-11-09",
-      "color": "#4299E1",
-      "allDay": true,
-      "ticker": "KKR",
-      "sector": "Financials",
-      "name": "KKR & CO",
-      "timing": "BMO"
-    },
-    {
-      "title": "OXY · AMC",
-      "start": "2026-11-09",
-      "color": "#F6AD55",
-      "allDay": true,
-      "ticker": "OXY",
-      "sector": "Commodities",
-      "name": "옥시덴털 페트롤리엄",
-      "timing": "AMC"
-    },
-    {
-      "title": "RKLB · AMC",
-      "start": "2026-11-09",
-      "color": "#FC8181",
-      "allDay": true,
-      "ticker": "RKLB",
-      "sector": "Aerospace & Defense",
-      "name": "로켓 랩",
-      "timing": "AMC"
-    },
     {
       "title": "GO · AMC",
       "start": "2026-11-10",
@@ -2277,6 +2247,16 @@
       "sector": "Consumer & Retail",
       "name": "룰루레몬 애슬레티카",
       "timing": ""
+    },
+    {
+      "title": "ORCL · AMC",
+      "start": "2027-06-08",
+      "color": "#B794F4",
+      "allDay": true,
+      "ticker": "ORCL",
+      "sector": "Tech",
+      "name": "오라클",
+      "timing": "AMC"
     }
   ]
 }
