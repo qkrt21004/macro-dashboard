@@ -1,33 +1,13 @@
 {
-  "generated_at": "2026-12-10",
-  "window_from": "2026-09-11",
-  "window_to": "2027-06-08",
+  "generated_at": "2026-12-11",
+  "window_from": "2026-09-12",
+  "window_to": "2027-06-09",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
-  "event_count": 225,
+  "event_count": 224,
   "events": [
-    {
-      "title": "GO · AMC",
-      "start": "2026-11-10",
-      "color": "#68D391",
-      "allDay": true,
-      "ticker": "GO",
-      "sector": "Consumer & Retail",
-      "name": "그로서리 아웃렛 홀딩스",
-      "timing": "AMC"
-    },
-    {
-      "title": "TDG · BMO",
-      "start": "2026-11-10",
-      "color": "#FC8181",
-      "allDay": true,
-      "ticker": "TDG",
-      "sector": "Aerospace & Defense",
-      "name": "트랜스다임 그룹",
-      "timing": "BMO"
-    },
     {
       "title": "CSCO · AMC",
       "start": "2026-11-12",
@@ -299,14 +279,14 @@
       "timing": "AMC"
     },
     {
-      "title": "DRI",
+      "title": "DRI · BMO",
       "start": "2026-12-18",
       "color": "#68D391",
       "allDay": true,
       "ticker": "DRI",
       "sector": "Consumer & Retail",
       "name": "다든 레스토랑",
-      "timing": ""
+      "timing": "BMO"
     },
     {
       "title": "USB · AMC",
@@ -2257,6 +2237,16 @@
       "sector": "Tech",
       "name": "오라클",
       "timing": "AMC"
+    },
+    {
+      "title": "ADBE",
+      "start": "2027-06-09",
+      "color": "#B794F4",
+      "allDay": true,
+      "ticker": "ADBE",
+      "sector": "Tech",
+      "name": "어도비",
+      "timing": ""
     }
   ]
 }
