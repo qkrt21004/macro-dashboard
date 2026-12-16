@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15",
-  "window_from": "2026-09-16",
-  "window_to": "2027-06-13",
+  "generated_at": "2026-12-16",
+  "window_from": "2026-09-17",
+  "window_to": "2027-06-14",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
-  "event_count": 220,
+  "event_count": 223,
   "events": [
     {
       "title": "BIDU · BMO",
@@ -1636,6 +1636,36 @@
       "ticker": "CROX",
       "sector": "Consumer & Retail",
       "name": "크록스",
+      "timing": ""
+    },
+    {
+      "title": "DTE",
+      "start": "2027-04-28",
+      "color": "#F6AD55",
+      "allDay": true,
+      "ticker": "DTE",
+      "sector": "Commodities",
+      "name": "DTE 에너지",
+      "timing": ""
+    },
+    {
+      "title": "IRM",
+      "start": "2027-04-28",
+      "color": "#4FD1C5",
+      "allDay": true,
+      "ticker": "IRM",
+      "sector": "REITs",
+      "name": "아이언 마운틴",
+      "timing": ""
+    },
+    {
+      "title": "LHX",
+      "start": "2027-04-28",
+      "color": "#FC8181",
+      "allDay": true,
+      "ticker": "LHX",
+      "sector": "Aerospace & Defense",
+      "name": "L3 해리스 테크놀로지스",
       "timing": ""
     },
     {
