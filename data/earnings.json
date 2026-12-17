@@ -1,33 +1,13 @@
 {
-  "generated_at": "2026-12-16",
-  "window_from": "2026-09-17",
-  "window_to": "2027-06-14",
+  "generated_at": "2026-12-17",
+  "window_from": "2026-09-18",
+  "window_to": "2027-06-15",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
-  "event_count": 223,
+  "event_count": 221,
   "events": [
-    {
-      "title": "BIDU · BMO",
-      "start": "2026-11-16",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "BIDU",
-      "sector": "Tech",
-      "name": "바이두(ADR)",
-      "timing": "BMO"
-    },
-    {
-      "title": "RCAT · AMC",
-      "start": "2026-11-16",
-      "color": "#FC8181",
-      "allDay": true,
-      "ticker": "RCAT",
-      "sector": "Aerospace & Defense",
-      "name": "레드 캣 홀딩스",
-      "timing": "AMC"
-    },
     {
       "title": "NVDA · AMC",
       "start": "2026-11-17",
