@@ -1,23 +1,13 @@
 {
-  "generated_at": "2026-12-17",
-  "window_from": "2026-09-18",
-  "window_to": "2027-06-15",
+  "generated_at": "2026-12-18",
+  "window_from": "2026-09-19",
+  "window_to": "2027-06-16",
   "ticker_count": 124,
   "succeeded": 106,
   "empty": 18,
   "failed": 0,
   "event_count": 221,
   "events": [
-    {
-      "title": "NVDA · AMC",
-      "start": "2026-11-17",
-      "color": "#B794F4",
-      "allDay": true,
-      "ticker": "NVDA",
-      "sector": "Tech",
-      "name": "엔비디아",
-      "timing": "AMC"
-    },
     {
       "title": "TGT · BMO",
       "start": "2026-11-18",
@@ -2216,6 +2206,16 @@
       "ticker": "ADBE",
       "sector": "Tech",
       "name": "어도비",
+      "timing": ""
+    },
+    {
+      "title": "KR",
+      "start": "2027-06-16",
+      "color": "#68D391",
+      "allDay": true,
+      "ticker": "KR",
+      "sector": "Consumer & Retail",
+      "name": "크로거",
       "timing": ""
     }
   ]
